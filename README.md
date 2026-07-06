@@ -82,13 +82,12 @@ Edit `.env`:
 
 ```env
 VITE_SUPABASE_URL=https://your-project-id.supabase.co
-VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6...
+VITE_SUPABASE_ANON_KEY= key
 
 VITE_ADMIN_USERNAME=admin
 VITE_ADMIN_PASSWORD=change_this_password
 ```
 
-> ⚠️ Never commit `.env` to git. It's already in `.gitignore`.
 
 ---
 
